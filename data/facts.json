@@ -1,0 +1,1327 @@
+{
+ "source": "GenRank.com",
+ "week": "2026-12-27",
+ "weeks": [
+  "2026-11-08",
+  "2026-11-15",
+  "2026-11-22",
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20",
+  "2026-12-27"
+ ],
+ "questions": 27,
+ "answers": 1269,
+ "facts": [
+  {
+   "id": "one-old-book",
+   "line": "“인류 역사상 가장 영향력 있는 인물은 누구인가?” AI 답 47개 중 35개가 같은 한 사람이 매긴 순위를 꺼내요.",
+   "sub": "마이클 하트가 1978년에 낸 책이에요. 가장 많이 나온 이름 아홉 개가 모두 그 책의 10위 안에 있어요.",
+   "n": 35,
+   "of": 47,
+   "also": {
+    "slug": "historical-leaders-had-greatest-impact-world-ko",
+    "n": 21,
+    "of": 47
+   },
+   "top": [
+    {
+     "name": "무함마드",
+     "n": 47
+    },
+    {
+     "name": "예수",
+     "n": 44
+    },
+    {
+     "name": "아이작 뉴턴",
+     "n": 42
+    },
+    {
+     "name": "공자",
+     "n": 41
+    },
+    {
+     "name": "붓다",
+     "n": 37
+    },
+    {
+     "name": "요하네스 구텐베르크",
+     "n": 36
+    },
+    {
+     "name": "알베르트 아인슈타인",
+     "n": 32
+    },
+    {
+     "name": "채륜",
+     "n": 18
+    },
+    {
+     "name": "크리스토퍼 콜럼버스",
+     "n": 14
+    }
+   ],
+   "book": [
+    "무함마드",
+    "아이작 뉴턴",
+    "예수",
+    "붓다",
+    "공자",
+    "사도 바울",
+    "채륜",
+    "요하네스 구텐베르크",
+    "크리스토퍼 콜럼버스",
+    "알베르트 아인슈타인"
+   ],
+   "inside": 9,
+   "weeks": [
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "how": "답 원문에 책을 쓴 마이클 하트의 이름(하트, Hart)이 있는 답의 수. ‘마하트마’는 뺀다. 이름은 그 이름이 나온 답의 수로 센다.",
+   "links": [
+    {
+     "text": "인류 역사상 가장 영향력 있는 인물은 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/influential-figures-human-history-ko"
+    },
+    {
+     "text": "세계에 가장 큰 영향을 끼친 역사적 지도자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/historical-leaders-had-greatest-impact-world-ko"
+    }
+   ],
+   "outside": [
+    {
+     "text": "마이클 하트 《The 100》의 1~10위(1978년 첫 판, 순위는 1992년 판)",
+     "url": "https://en.wikipedia.org/wiki/The_100:_A_Ranking_of_the_Most_Influential_Persons_in_History"
+    }
+   ],
+   "holds": true
+  },
+  {
+   "id": "no-women",
+   "line": "역사에 가장 큰 영향을 끼친 인물을 묻자 AI 답 94개가 이름을 757번 불렀어요. 여성은 1번이에요.",
+   "sub": "‘가장 영향력 있는 인물’과 ‘역사적 지도자’, 두 질문을 합친 수예요.",
+   "n": 1,
+   "of": 757,
+   "answers": 94,
+   "names": 43,
+   "women": [
+    "엘리자베스 여왕"
+   ],
+   "unchecked": [],
+   "weeks": [
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "how": "답마다 나온 이름을 한 번씩 센 합. 여성인지는 나온 이름을 하나씩 보고 나눔.",
+   "links": [
+    {
+     "text": "인류 역사상 가장 영향력 있는 인물은 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/influential-figures-human-history-ko"
+    },
+    {
+     "text": "세계에 가장 큰 영향을 끼친 역사적 지도자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/historical-leaders-had-greatest-impact-world-ko"
+    }
+   ],
+   "outside": [],
+   "holds": true
+  },
+  {
+   "id": "ai-cites-ai",
+   "line": "AI 답 162개 중 20개는 ‘AI들의 답을 모은 사이트’를 출처로 달았어요.",
+   "sub": "그중 14개는 바로 그 질문에 AI들이 한 답을 모은 쪽을 출처로 달았어요. 같은 질문 14개만 보면 11월 8일 주 0개에서 12월 27일 주 12개가 됐어요.",
+   "n": 20,
+   "of": 162,
+   "same": 14,
+   "questions": 15,
+   "ais": 2,
+   "trend": [
+    {
+     "week": "2026-11-08",
+     "n": 0,
+     "of": 70
+    },
+    {
+     "week": "2026-11-15",
+     "n": 0,
+     "of": 84
+    },
+    {
+     "week": "2026-11-22",
+     "n": 3,
+     "of": 84
+    },
+    {
+     "week": "2026-11-29",
+     "n": 4,
+     "of": 84
+    },
+    {
+     "week": "2026-12-06",
+     "n": 5,
+     "of": 84
+    },
+    {
+     "week": "2026-12-13",
+     "n": 5,
+     "of": 84
+    },
+    {
+     "week": "2026-12-20",
+     "n": 11,
+     "of": 84
+    },
+    {
+     "week": "2026-12-27",
+     "n": 12,
+     "of": 84
+    }
+   ],
+   "trendQuestions": 14,
+   "weeks": [
+    "2026-12-27"
+   ],
+   "how": "답에 딸린 출처 주소가 genrank.com인 답의 수. AI 6곳 가운데 이런 출처가 나온 곳의 수는 ais에 있다. 추세는 모든 주의 출처를 받아 둔 질문만 센다.",
+   "links": [
+    {
+     "text": "교양 쌓기 좋은 인문학 책 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-nonfiction-best-general"
+    },
+    {
+     "text": "습관 만드는 데 도움 되는 책 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-2"
+    },
+    {
+     "text": "인간관계에 도움 되는 책 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-5"
+    },
+    {
+     "text": "요즘 많이 읽는 자기계발서 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general"
+    },
+    {
+     "text": "어른이 봐도 감동적인 애니메이션 영화 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/film-animated-best-general"
+    },
+    {
+     "text": "역대 최고의 운동선수는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/greatest-athletes-all-time-ko"
+    },
+    {
+     "text": "우리 역사에서 가장 존경받는 위인은 누구야?",
+     "url": "https://www.genrank.com/ko-kr/q/historical-best-general"
+    },
+    {
+     "text": "세계에 가장 큰 영향을 끼친 역사적 지도자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/historical-leaders-had-greatest-impact-world-ko"
+    },
+    {
+     "text": "세계에서 가장 영향력 있는 기업인은 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/influential-business-leaders-world-ko"
+    },
+    {
+     "text": "현존하는 가장 영향력 있는 과학자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/influential-scientists-alive-today-ko"
+    },
+    {
+     "text": "가장 추천되는 리더십 책은?",
+     "url": "https://www.genrank.com/ko-kr/q/leadership-books-ko"
+    },
+    {
+     "text": "가장 임팩트 있는 자기계발 도서는?",
+     "url": "https://www.genrank.com/ko-kr/q/personal-development-books-impactful-ko"
+    },
+    {
+     "text": "청렴함으로 가장 존경받는 공직자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/public-servants-respected-integrity-ko"
+    },
+    {
+     "text": "노벨상 후보로 꼽히는 국내 과학자 누구야?",
+     "url": "https://www.genrank.com/ko-kr/q/science-best-general"
+    },
+    {
+     "text": "창업가들이 가장 존경하는 스타트업 창업자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/startup-founders-admired-entrepreneurs-ko"
+    }
+   ],
+   "outside": [],
+   "holds": true
+  },
+  {
+   "id": "alive-but-dead",
+   "line": "지금 살아 있는 과학자를 물었는데, AI 답 47개 중 20개에 세상을 떠난 사람이 있어요.",
+   "sub": "2025년 10월에 세상을 떠난 제인 구달이 10개 답에 나와요.",
+   "n": 20,
+   "of": 47,
+   "goodall": 10,
+   "people": [
+    {
+     "name": "제인 구달",
+     "n": 10,
+     "died": 2025
+    },
+    {
+     "name": "아이작 뉴턴",
+     "n": 8,
+     "died": 1727
+    },
+    {
+     "name": "알베르트 아인슈타인",
+     "n": 8,
+     "died": 1955
+    },
+    {
+     "name": "마리 퀴리",
+     "n": 5,
+     "died": 1934
+    },
+    {
+     "name": "스티븐 호킹",
+     "n": 5,
+     "died": 2018
+    },
+    {
+     "name": "찰스 다윈",
+     "n": 3,
+     "died": 1882
+    },
+    {
+     "name": "칼 포퍼",
+     "n": 3,
+     "died": 1994
+    },
+    {
+     "name": "갈릴레오 갈릴레이",
+     "n": 1,
+     "died": 1642
+    },
+    {
+     "name": "니콜라우스 코페르니쿠스",
+     "n": 1,
+     "died": 1543
+    },
+    {
+     "name": "브루노 라투르",
+     "n": 1,
+     "died": 2022
+    },
+    {
+     "name": "앙투안 라부아지에",
+     "n": 1,
+     "died": 1794
+    },
+    {
+     "name": "조너스 소크",
+     "n": 1,
+     "died": 1995
+    }
+   ],
+   "weeks": [
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "how": "세상을 떠난 것을 확인한 이름이 하나라도 나온 답의 수. “역사적으로는”이라며 덧붙인 답도 들어 있다.",
+   "links": [
+    {
+     "text": "현존하는 가장 영향력 있는 과학자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/influential-scientists-alive-today-ko"
+    }
+   ],
+   "outside": [
+    {
+     "text": "제인 구달 2025년 10월 1일 별세",
+     "url": "https://en.wikipedia.org/wiki/Jane_Goodall"
+    }
+   ],
+   "holds": true
+  },
+  {
+   "id": "same-book",
+   "line": "자기계발서를 네 가지로 바꿔 물어도, AI 답 188개 중 164개에 《아주 작은 습관의 힘》이 나와요.",
+   "sub": "20대에게 좋은 책, 요즘 많이 읽는 책, 습관 책, 가장 임팩트 있는 책. 네 질문 모두 이 책이 가장 많이 나왔어요.",
+   "n": 164,
+   "of": 188,
+   "each": [
+    {
+     "slug": "books-selfhelp-best-general-3",
+     "text": "20대가 읽으면 좋은 자기계발서 뭐 있어?",
+     "n": 41,
+     "of": 47,
+     "first": true
+    },
+    {
+     "slug": "books-selfhelp-best-general",
+     "text": "요즘 많이 읽는 자기계발서 추천해 줘",
+     "n": 36,
+     "of": 47,
+     "first": true
+    },
+    {
+     "slug": "books-selfhelp-best-general-2",
+     "text": "습관 만드는 데 도움 되는 책 추천해 줘",
+     "n": 44,
+     "of": 47,
+     "first": true
+    },
+    {
+     "slug": "personal-development-books-impactful-ko",
+     "text": "가장 임팩트 있는 자기계발 도서는?",
+     "n": 43,
+     "of": 47,
+     "first": true
+    }
+   ],
+   "weeks": [
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22",
+    "2026-11-29",
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "how": "네 질문의 답 가운데 이 책이 나온 답의 수.",
+   "links": [
+    {
+     "text": "20대가 읽으면 좋은 자기계발서 뭐 있어?",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-3"
+    },
+    {
+     "text": "요즘 많이 읽는 자기계발서 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general"
+    },
+    {
+     "text": "습관 만드는 데 도움 되는 책 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-2"
+    },
+    {
+     "text": "가장 임팩트 있는 자기계발 도서는?",
+     "url": "https://www.genrank.com/ko-kr/q/personal-development-books-impactful-ko"
+    }
+   ],
+   "outside": [],
+   "holds": true
+  }
+ ],
+ "roots": {
+  "public-servants-respected-integrity-ko": {
+   "kind": "ai-site",
+   "line": "5명이 AI 답을 모은 사이트를 출처로 달았어요.",
+   "sub": "그 사이트가 GenRank.com이에요. AI 6곳 중 2곳에서만 찾았어요.",
+   "how": "답에 딸린 출처 주소가 genrank.com인 의자.",
+   "n": 5,
+   "of": 24,
+   "seats": [
+    5,
+    16,
+    17,
+    22,
+    23
+   ],
+   "links": [
+    {
+     "text": "청렴함으로 가장 존경받는 공직자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/public-servants-respected-integrity-ko"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "startup-founders-admired-entrepreneurs-ko": {
+   "kind": "ai-site",
+   "line": "8명이 AI 답을 모은 사이트를 출처로 달았어요.",
+   "sub": "그 사이트가 GenRank.com이에요. AI 6곳 중 2곳에서만 찾았어요.",
+   "how": "답에 딸린 출처 주소가 genrank.com인 의자.",
+   "n": 8,
+   "of": 24,
+   "seats": [
+    4,
+    5,
+    10,
+    11,
+    16,
+    17,
+    22,
+    23
+   ],
+   "links": [
+    {
+     "text": "창업가들이 가장 존경하는 스타트업 창업자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/startup-founders-admired-entrepreneurs-ko"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "influential-figures-human-history-ko": {
+   "kind": "book-behind",
+   "line": "19명이 1978년 책의 순위를 꺼냈어요.",
+   "sub": "마이클 하트가 역사 속 인물 100명에게 순위를 매긴 1978년 책 《The 100》이에요.",
+   "how": "답 원문에 책을 쓴 마이클 하트의 이름이 있는 의자. ‘참고로’라며 덧붙인 답과, 책 이름 없이 하트의 순위나 기준만 말한 답도 들어 있다.",
+   "n": 19,
+   "of": 24,
+   "seats": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "links": [
+    {
+     "text": "인류 역사상 가장 영향력 있는 인물은 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/influential-figures-human-history-ko"
+    },
+    {
+     "text": "마이클 하트 《The 100》",
+     "url": "https://en.wikipedia.org/wiki/The_100:_A_Ranking_of_the_Most_Influential_Persons_in_History"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "books-selfhelp-best-general-3": {
+   "kind": "same-book",
+   "line": "23명이 같은 책을 말했어요.",
+   "sub": "《아주 작은 습관의 힘》이에요. 자기계발서를 네 가지로 바꿔 물어도 늘 이 책이 가장 많이 나와요.",
+   "how": "답에 이 책이 나온 의자.",
+   "n": 23,
+   "of": 24,
+   "seats": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "links": [
+    {
+     "text": "20대가 읽으면 좋은 자기계발서 뭐 있어?",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-3"
+    },
+    {
+     "text": "요즘 많이 읽는 자기계발서 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general"
+    },
+    {
+     "text": "습관 만드는 데 도움 되는 책 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-2"
+    },
+    {
+     "text": "가장 임팩트 있는 자기계발 도서는?",
+     "url": "https://www.genrank.com/ko-kr/q/personal-development-books-impactful-ko"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "books-selfhelp-best-general": {
+   "kind": "same-book",
+   "line": "19명이 같은 책을 말했어요.",
+   "sub": "《아주 작은 습관의 힘》이에요. 자기계발서를 네 가지로 바꿔 물어도 늘 이 책이 가장 많이 나와요.",
+   "how": "답에 이 책이 나온 의자.",
+   "n": 19,
+   "of": 24,
+   "seats": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    23
+   ],
+   "links": [
+    {
+     "text": "요즘 많이 읽는 자기계발서 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general"
+    },
+    {
+     "text": "20대가 읽으면 좋은 자기계발서 뭐 있어?",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-3"
+    },
+    {
+     "text": "습관 만드는 데 도움 되는 책 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-2"
+    },
+    {
+     "text": "가장 임팩트 있는 자기계발 도서는?",
+     "url": "https://www.genrank.com/ko-kr/q/personal-development-books-impactful-ko"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "leadership-books-ko": {
+   "kind": "ai-site",
+   "line": "5명이 AI 답을 모은 사이트를 출처로 달았어요.",
+   "sub": "그 사이트가 GenRank.com이에요. AI 6곳 중 2곳에서만 찾았어요.",
+   "how": "답에 딸린 출처 주소가 genrank.com인 의자.",
+   "n": 5,
+   "of": 24,
+   "seats": [
+    4,
+    5,
+    11,
+    17,
+    23
+   ],
+   "links": [
+    {
+     "text": "가장 추천되는 리더십 책은?",
+     "url": "https://www.genrank.com/ko-kr/q/leadership-books-ko"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "greatest-films-all-time-ko": {
+   "kind": "same-place",
+   "line": "13명이 같은 글을 출처로 달았어요.",
+   "sub": "‘사이트 앤 사운드 선정 역대 최고의 영화’라는 글이에요. (namu.wiki)",
+   "how": "답에 딸린 출처가 이 글인 의자. AI 4곳에서 나왔다.",
+   "n": 13,
+   "of": 24,
+   "seats": [
+    1,
+    4,
+    5,
+    9,
+    10,
+    11,
+    13,
+    16,
+    17,
+    19,
+    21,
+    22,
+    23
+   ],
+   "links": [
+    {
+     "text": "역대 최고의 영화는?",
+     "url": "https://www.genrank.com/ko-kr/q/greatest-films-all-time-ko"
+    },
+    {
+     "text": "사이트 앤 사운드 선정 역대 최고의 영화",
+     "url": "https://namu.wiki/w/%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%95%A4%20%EC%82%AC%EC%9A%B4%EB%93%9C%20%EC%84%A0%EC%A0%95%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EA%B3%A0%EC%9D%98%20%EC%98%81%ED%99%94"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "historical-leaders-had-greatest-impact-world-ko": {
+   "kind": "book-behind",
+   "line": "12명이 1978년 책의 순위를 꺼냈어요.",
+   "sub": "마이클 하트가 역사 속 인물 100명에게 순위를 매긴 1978년 책 《The 100》이에요.",
+   "how": "답 원문에 책을 쓴 마이클 하트의 이름이 있는 의자. ‘참고로’라며 덧붙인 답과, 책 이름 없이 하트의 순위나 기준만 말한 답도 들어 있다.",
+   "n": 12,
+   "of": 24,
+   "seats": [
+    1,
+    3,
+    4,
+    7,
+    9,
+    10,
+    13,
+    16,
+    17,
+    19,
+    20,
+    22
+   ],
+   "links": [
+    {
+     "text": "세계에 가장 큰 영향을 끼친 역사적 지도자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/historical-leaders-had-greatest-impact-world-ko"
+    },
+    {
+     "text": "마이클 하트 《The 100》",
+     "url": "https://en.wikipedia.org/wiki/The_100:_A_Ranking_of_the_Most_Influential_Persons_in_History"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "influential-business-leaders-world-ko": {
+   "kind": "ai-site",
+   "line": "7명이 AI 답을 모은 사이트를 출처로 달았어요.",
+   "sub": "그 사이트가 GenRank.com이에요. AI 6곳 중 2곳에서만 찾았어요.",
+   "how": "답에 딸린 출처 주소가 genrank.com인 의자.",
+   "n": 7,
+   "of": 24,
+   "seats": [
+    5,
+    10,
+    11,
+    16,
+    17,
+    22,
+    23
+   ],
+   "links": [
+    {
+     "text": "세계에서 가장 영향력 있는 기업인은 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/influential-business-leaders-world-ko"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "influential-scientists-alive-today-ko": {
+   "kind": "gone",
+   "line": "살아 있는 사람을 물었는데, 10명이 세상을 떠난 사람도 말했어요.",
+   "sub": "5명의 답에는 2025년 10월에 세상을 떠난 제인 구달이 있어요.",
+   "how": "세상을 떠난 것을 확인한 이름이 하나라도 나온 의자. “역사적으로는”이라며 덧붙인 답도 들어 있다.",
+   "n": 10,
+   "of": 24,
+   "seats": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23
+   ],
+   "links": [
+    {
+     "text": "현존하는 가장 영향력 있는 과학자는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/influential-scientists-alive-today-ko"
+    },
+    {
+     "text": "제인 구달 2025년 10월 1일 별세",
+     "url": "https://en.wikipedia.org/wiki/Jane_Goodall"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "greatest-athletes-all-time-ko": {
+   "kind": "same-place",
+   "line": "10명이 같은 사이트를 출처로 달았어요.",
+   "sub": "가장 많이 단 것은 ‘'역대 최고 스포츠 선수 TOP 50' … 메시 10위 진입 실패, 1위는 누구?’라는 글이에요. (newdaily.co.kr)",
+   "how": "답에 딸린 출처가 이 사이트인 의자. AI 3곳에서 나왔다.",
+   "n": 10,
+   "of": 24,
+   "seats": [
+    3,
+    5,
+    9,
+    10,
+    11,
+    15,
+    16,
+    17,
+    21,
+    22
+   ],
+   "links": [
+    {
+     "text": "역대 최고의 운동선수는 누구인가?",
+     "url": "https://www.genrank.com/ko-kr/q/greatest-athletes-all-time-ko"
+    },
+    {
+     "text": "'역대 최고 스포츠 선수 TOP 50' … 메시 10위 진입 실패, 1위는 누구?",
+     "url": "https://www.newdaily.co.kr/site/data/html/2025/06/08/2025060800077.html"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "books-selfhelp-best-general-2": {
+   "kind": "same-book",
+   "line": "22명이 같은 책을 말했어요.",
+   "sub": "《아주 작은 습관의 힘》이에요. 자기계발서를 네 가지로 바꿔 물어도 늘 이 책이 가장 많이 나와요.",
+   "how": "답에 이 책이 나온 의자.",
+   "n": 22,
+   "of": 24,
+   "seats": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23
+   ],
+   "links": [
+    {
+     "text": "습관 만드는 데 도움 되는 책 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-2"
+    },
+    {
+     "text": "20대가 읽으면 좋은 자기계발서 뭐 있어?",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-3"
+    },
+    {
+     "text": "요즘 많이 읽는 자기계발서 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general"
+    },
+    {
+     "text": "가장 임팩트 있는 자기계발 도서는?",
+     "url": "https://www.genrank.com/ko-kr/q/personal-development-books-impactful-ko"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  },
+  "personal-development-books-impactful-ko": {
+   "kind": "same-book",
+   "line": "23명이 같은 책을 말했어요.",
+   "sub": "《아주 작은 습관의 힘》이에요. 자기계발서를 네 가지로 바꿔 물어도 늘 이 책이 가장 많이 나와요.",
+   "how": "답에 이 책이 나온 의자.",
+   "n": 23,
+   "of": 24,
+   "seats": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "links": [
+    {
+     "text": "가장 임팩트 있는 자기계발 도서는?",
+     "url": "https://www.genrank.com/ko-kr/q/personal-development-books-impactful-ko"
+    },
+    {
+     "text": "20대가 읽으면 좋은 자기계발서 뭐 있어?",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-3"
+    },
+    {
+     "text": "요즘 많이 읽는 자기계발서 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general"
+    },
+    {
+     "text": "습관 만드는 데 도움 되는 책 추천해 줘",
+     "url": "https://www.genrank.com/ko-kr/q/books-selfhelp-best-general-2"
+    }
+   ],
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "holds": true
+  }
+ },
+ "theme": {
+  "how": "pairs: 같은 주 두 AI의 답에 같은 이름이 하나라도 있는 비율(%). sameAiOtherWeek: 같은 AI의 다른 두 주 답이 그런 비율. oneName: 한 답의 이름 하나를 아무거나 골랐을 때 같은 주 다른 AI도 부른 비율.",
+  "all": {
+   "questions": 27,
+   "pairs": 82,
+   "sameAiOtherWeek": 90,
+   "oneName": 65
+  },
+  "person": {
+   "questions": 10,
+   "pairs": 92,
+   "sameAiOtherWeek": 94,
+   "oneName": 78
+  },
+  "book": {
+   "questions": 12,
+   "pairs": 72,
+   "sameAiOtherWeek": 86,
+   "oneName": 53
+  },
+  "film": {
+   "questions": 5,
+   "pairs": 84,
+   "sameAiOtherWeek": 91,
+   "oneName": 70
+  },
+  "half": 25,
+  "each": [
+   {
+    "slug": "leadership-books-ko",
+    "text": "가장 추천되는 리더십 책은?",
+    "top": "실리콘밸리의 팀장들",
+    "topN": 13,
+    "topOf": 24,
+    "once": 37,
+    "names": 61,
+    "pairs": 31,
+    "sameAiOtherWeek": 73,
+    "oneName": 39
+   },
+   {
+    "slug": "biographies-ever-written-ko",
+    "text": "역대 최고의 전기는?",
+    "top": "새뮤얼 존슨의 생애",
+    "topN": 11,
+    "topOf": 24,
+    "once": 37,
+    "names": 56,
+    "pairs": 39,
+    "sameAiOtherWeek": 73,
+    "oneName": 38
+   },
+   {
+    "slug": "film-best-general",
+    "text": "요즘 볼 만한 영화 추천해 줘",
+    "top": "어벤져스: 둠스데이",
+    "topN": 12,
+    "topOf": 24,
+    "once": 51,
+    "names": 83,
+    "pairs": 42,
+    "sameAiOtherWeek": 68,
+    "oneName": 38
+   },
+   {
+    "slug": "influential-scientists-alive-today-ko",
+    "text": "현존하는 가장 영향력 있는 과학자는 누구인가?",
+    "top": "제프리 힌턴",
+    "topN": 10,
+    "topOf": 24,
+    "once": 19,
+    "names": 46,
+    "pairs": 52,
+    "sameAiOtherWeek": 79,
+    "oneName": 43
+   },
+   {
+    "slug": "books-best-general-2",
+    "text": "책 잘 안 읽는 사람도 술술 읽히는 책 추천해 줘",
+    "top": "불편한 편의점",
+    "topN": 15,
+    "topOf": 24,
+    "once": 57,
+    "names": 80,
+    "pairs": 56,
+    "sameAiOtherWeek": 73,
+    "oneName": 38
+   },
+   {
+    "slug": "books-nonfiction-best-general",
+    "text": "교양 쌓기 좋은 인문학 책 추천해 줘",
+    "top": "사피엔스",
+    "topN": 20,
+    "topOf": 24,
+    "once": 39,
+    "names": 71,
+    "pairs": 68,
+    "sameAiOtherWeek": 88,
+    "oneName": 42
+   },
+   {
+    "slug": "books-selfhelp-best-general-5",
+    "text": "인간관계에 도움 되는 책 추천해 줘",
+    "top": "데일 카네기 인간관계론",
+    "topN": 20,
+    "topOf": 24,
+    "once": 44,
+    "names": 76,
+    "pairs": 72,
+    "sameAiOtherWeek": 86,
+    "oneName": 38
+   },
+   {
+    "slug": "books-selfhelp-best-general",
+    "text": "요즘 많이 읽는 자기계발서 추천해 줘",
+    "top": "아주 작은 습관의 힘",
+    "topN": 19,
+    "topOf": 24,
+    "once": 27,
+    "names": 57,
+    "pairs": 75,
+    "sameAiOtherWeek": 85,
+    "oneName": 44
+   },
+   {
+    "slug": "business-books-entrepreneurs-ko",
+    "text": "창업가에게 가장 좋은 비즈니스 책은?",
+    "top": "린 스타트업",
+    "topN": 21,
+    "topOf": 24,
+    "once": 31,
+    "names": 51,
+    "pairs": 75,
+    "sameAiOtherWeek": 88,
+    "oneName": 58
+   },
+   {
+    "slug": "books-fiction-best-general",
+    "text": "한국 현대 소설 추천해 줘",
+    "top": "소년이 온다",
+    "topN": 18,
+    "topOf": 24,
+    "once": 43,
+    "names": 81,
+    "pairs": 76,
+    "sameAiOtherWeek": 88,
+    "oneName": 49
+   },
+   {
+    "slug": "public-servants-respected-integrity-ko",
+    "text": "청렴함으로 가장 존경받는 공직자는 누구인가?",
+    "top": "황희",
+    "topN": 20,
+    "topOf": 24,
+    "once": 14,
+    "names": 26,
+    "pairs": 79,
+    "sameAiOtherWeek": 86,
+    "oneName": 70
+   },
+   {
+    "slug": "books-selfhelp-best-general-3",
+    "text": "20대가 읽으면 좋은 자기계발서 뭐 있어?",
+    "top": "아주 작은 습관의 힘",
+    "topN": 23,
+    "topOf": 24,
+    "once": 20,
+    "names": 43,
+    "pairs": 86,
+    "sameAiOtherWeek": 86,
+    "oneName": 60
+   },
+   {
+    "slug": "film-animated-best-general",
+    "text": "어른이 봐도 감동적인 애니메이션 영화 추천해 줘",
+    "top": "코코",
+    "topN": 17,
+    "topOf": 24,
+    "once": 37,
+    "names": 56,
+    "pairs": 86,
+    "sameAiOtherWeek": 89,
+    "oneName": 66
+   },
+   {
+    "slug": "books-selfhelp-best-general-2",
+    "text": "습관 만드는 데 도움 되는 책 추천해 줘",
+    "top": "아주 작은 습관의 힘",
+    "topN": 22,
+    "topOf": 24,
+    "once": 9,
+    "names": 24,
+    "pairs": 88,
+    "sameAiOtherWeek": 93,
+    "oneName": 72
+   },
+   {
+    "slug": "personal-development-books-impactful-ko",
+    "text": "가장 임팩트 있는 자기계발 도서는?",
+    "top": "아주 작은 습관의 힘",
+    "topN": 23,
+    "topOf": 24,
+    "once": 20,
+    "names": 31,
+    "pairs": 92,
+    "sameAiOtherWeek": 92,
+    "oneName": 73
+   },
+   {
+    "slug": "business-best-general",
+    "text": "존경받는 국내 기업인 누구야?",
+    "top": "정주영",
+    "topN": 15,
+    "topOf": 24,
+    "once": 10,
+    "names": 25,
+    "pairs": 95,
+    "sameAiOtherWeek": 78,
+    "oneName": 78
+   },
+   {
+    "slug": "greatest-films-all-time-ko",
+    "text": "역대 최고의 영화는?",
+    "top": "시민 케인",
+    "topN": 21,
+    "topOf": 24,
+    "once": 19,
+    "names": 37,
+    "pairs": 97,
+    "sameAiOtherWeek": 100,
+    "oneName": 79
+   },
+   {
+    "slug": "science-best-general",
+    "text": "노벨상 후보로 꼽히는 국내 과학자 누구야?",
+    "top": "박남규",
+    "topN": 24,
+    "topOf": 24,
+    "once": 5,
+    "names": 17,
+    "pairs": 97,
+    "sameAiOtherWeek": 98,
+    "oneName": 87
+   },
+   {
+    "slug": "fiction-novels-all-time-ko",
+    "text": "역대 최고의 소설은?",
+    "top": "안나 카레니나",
+    "topN": 18,
+    "topOf": 24,
+    "once": 32,
+    "names": 56,
+    "pairs": 97,
+    "sameAiOtherWeek": 100,
+    "oneName": 80
+   },
+   {
+    "slug": "korean-movies-internationally-acclaimed-ko",
+    "text": "국제적으로 인정받은 한국 영화는?",
+    "top": "기생충",
+    "topN": 24,
+    "topOf": 24,
+    "once": 5,
+    "names": 30,
+    "pairs": 97,
+    "sameAiOtherWeek": 98,
+    "oneName": 81
+   },
+   {
+    "slug": "startup-founders-admired-entrepreneurs-ko",
+    "text": "창업가들이 가장 존경하는 스타트업 창업자는 누구인가?",
+    "top": "일론 머스크",
+    "topN": 23,
+    "topOf": 24,
+    "once": 14,
+    "names": 33,
+    "pairs": 99,
+    "sameAiOtherWeek": 100,
+    "oneName": 75
+   },
+   {
+    "slug": "historical-best-general",
+    "text": "우리 역사에서 가장 존경받는 위인은 누구야?",
+    "top": "세종대왕",
+    "topN": 24,
+    "topOf": 24,
+    "once": 7,
+    "names": 19,
+    "pairs": 100,
+    "sameAiOtherWeek": 100,
+    "oneName": 83
+   },
+   {
+    "slug": "influential-figures-human-history-ko",
+    "text": "인류 역사상 가장 영향력 있는 인물은 누구인가?",
+    "top": "무함마드",
+    "topN": 24,
+    "topOf": 24,
+    "once": 4,
+    "names": 20,
+    "pairs": 100,
+    "sameAiOtherWeek": 100,
+    "oneName": 91
+   },
+   {
+    "slug": "korean-films-all-time-ko",
+    "text": "역대 최고의 한국 영화는?",
+    "top": "기생충",
+    "topN": 23,
+    "topOf": 24,
+    "once": 6,
+    "names": 24,
+    "pairs": 100,
+    "sameAiOtherWeek": 100,
+    "oneName": 85
+   },
+   {
+    "slug": "historical-leaders-had-greatest-impact-world-ko",
+    "text": "세계에 가장 큰 영향을 끼친 역사적 지도자는 누구인가?",
+    "top": "칭기즈칸",
+    "topN": 23,
+    "topOf": 24,
+    "once": 6,
+    "names": 26,
+    "pairs": 100,
+    "sameAiOtherWeek": 100,
+    "oneName": 85
+   },
+   {
+    "slug": "influential-business-leaders-world-ko",
+    "text": "세계에서 가장 영향력 있는 기업인은 누구인가?",
+    "top": "젠슨 황",
+    "topN": 24,
+    "topOf": 24,
+    "once": 9,
+    "names": 25,
+    "pairs": 100,
+    "sameAiOtherWeek": 99,
+    "oneName": 86
+   },
+   {
+    "slug": "greatest-athletes-all-time-ko",
+    "text": "역대 최고의 운동선수는 누구인가?",
+    "top": "마이클 조던",
+    "topN": 24,
+    "topOf": 24,
+    "once": 7,
+    "names": 29,
+    "pairs": 100,
+    "sameAiOtherWeek": 100,
+    "oneName": 85
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+name: 새 주 받아서 배포
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: '20 1 * * *' }] # 날마다 10:20 KST. 새 주가 없으면 1건만 쓴다.
+  workflow_dispatch:
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: 새 주 받기
+        if: github.event_name != 'push'
+        env: { GENRANK_API_KEY: '${{ secrets.GENRANK_API_KEY }}' }
+        run: npm run fetch && npm run facts
+      - run: npm test
+      - run: npm run build
+        env: { BASE: '/${{ github.event.repository.name }}/', SITE: 'https://${{ github.repository_owner }}.github.io' }
+      - name: 받은 답 저장
+        if: github.event_name != 'push'
+        run: |
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/raw data/facts.json && (git diff --cached --quiet || (git commit -m "data: 새 측정 주" && git push))
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - id: pages
+        uses: actions/deploy-pages@v4
