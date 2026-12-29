@@ -75,6 +75,8 @@ function draw(hits) {
   $('names').innerHTML = [...new Set(qs.flatMap((x) => x.people.slice(0, 25).map((y) => y.name)))].map((n) => `<option value="${esc(n)}">`).join('');
 }
 $('ask').onsubmit = (e) => { e.preventDefault(); const n = $('name').value.trim(); if (!n) { say('이름을 하나 적어 주세요.'); $('name').focus(); return; } $('name').blur(); pick(topic, n); };
+// WebKit은 자동완성 목록이 있으면 Enter로 폼을 보내지 않는다. 한글 조합을 끝내는 Enter(229)는 넘기지 않는다.
+$('name').onkeydown = (e) => { if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229) { e.preventDefault(); if (!e.repeat) $('ask').requestSubmit(); } };
 document.querySelectorAll('[data-topic]').forEach((b) => { b.onclick = () => pick(b.dataset.topic, mem.last[b.dataset.topic] ?? ''); });
 $('also').onclick = (e) => { const b = e.target.closest('[data-q]'); if (b) pick(topic, name, b.dataset.q); };
 
